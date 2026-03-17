@@ -43,7 +43,7 @@
 ## Step 4: Install WYTV
 
 1. On the Roku Developer Installer page, scroll down to the **Upload** section
-2. Click **Browse** and select the `wytv-roku-v1.1.zip` file you downloaded
+2. Click **Browse** and select the `wytv-roku-v1.2.zip` file you downloaded
 3. Click **Install**
 4. Wait for the installation to complete (may take 30-60 seconds)
 5. The app will automatically launch when installation is complete

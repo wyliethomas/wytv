@@ -59,7 +59,7 @@ Download the latest release for your platform:
 
 **[Latest Releases](https://github.com/wyliethomas/wytv/releases)**
 
-- `wytv-roku-v1.1.zip` - For Roku devices
+- `wytv-roku-v1.2.zip` - For Roku devices
 - `app-debug.apk` - For Fire TV devices
 
 ---
